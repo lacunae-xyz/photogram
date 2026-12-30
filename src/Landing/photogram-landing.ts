@@ -102,7 +102,7 @@ export class PhotogramLanding extends LitElement {
     .empty-project-item {
       display: flex;
       border-radius: var(--pg-radius-s);
-      transition-property: transform background-color;
+      transition-property: transform, background-color;
       transition-duration: 0.5s;
       color: var(--pg-color-text);
       text-decoration: none;

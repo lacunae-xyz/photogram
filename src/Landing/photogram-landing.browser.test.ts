@@ -91,6 +91,14 @@ describe('photogram-landing', () => {
     );
   });
 
+  it('only transitions the transform and background of start cards', async () => {
+    const landing = await renderLanding();
+    const card = landing.shadowRoot!.querySelector('.empty-project-item')!;
+    expect(getComputedStyle(card).transitionProperty).toBe(
+      'transform, background-color',
+    );
+  });
+
   it('draws an illustration in every cell', async () => {
     const landing = await renderLanding();
     const names = [
